@@ -11,7 +11,7 @@ Here's a quick guide on starting and publishing your feature branch:
 
 1. First, make sure you are in the dev branch.
 ```
-$ git checkout develop
+$ git pull origin develop
 ```
 
 2. Use a prefix to indicate the type of branch (e.g., feature/, bugfix/, refactor/), followed by a brief description of the changes being made. For example:

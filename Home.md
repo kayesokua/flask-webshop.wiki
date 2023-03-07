@@ -14,10 +14,10 @@ Here's a quick guide on starting and publishing your feature branch:
 $ git pull origin develop
 ```
 
-2. Use a prefix to indicate the type of branch (e.g., feature/, bugfix/, refactor/), followed by a brief description of the changes being made. For example:
+2. When starting a branch, the prefix "feature/" is included by default. Therefore, you can simply provide a brief description of the changes being made without including the "feature/" prefix. For instance:
 
 ```
-$ git flow feature start refactor/factory-pattern-implementation
+$ git flow feature start factory-pattern-implementation
 ```
 3. Aim for atomic commits that are less than 400 lines of code for better readability:
 ```
@@ -27,11 +27,10 @@ $ git add application/store.py
 $ git commit -m "Implement factory pattern for store objects"
 $ git add application/templates/home.html
 $ git commit -m "Update home page layout"
-$ git flow feature publish 'refactor/factory-pattern-implementation'
 ```
 4. When you're ready for a pull request, publish the feature:
 ```
-$ git flow feature publish 'refactor/factory-pattern-implementation'
+$ git flow feature publish 'factory-pattern-implementation'
 ```
 Visit the repository to create your pull request. 😊
 

@@ -1,3 +1,5 @@
+Since we are at the early stage of developing a webshop template for beginners, our refactoring approach is "Preparatory Refactoring".
+
 1. **Identify a problem** and create a *Todo* item in the [Webshop Project Page](https://github.com/users/kayesokua/projects/3) with the problem's title, reason for the changes, affected file paths, and proposed treatment. Here's an example:
 ```
 Organization 📄: Create a Refactoring Workflow

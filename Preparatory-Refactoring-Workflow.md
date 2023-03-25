@@ -1,14 +1,12 @@
-Here are the procedural steps in refactoring the code base
-
-1. **Identify a problem** and create a *Todo* item in the [Webshop Project Page](https://github.com/users/kayesokua/projects/3) with the problem's title, reason for the changes, affected file paths, and proposed treatment. This is our template:
+1. **Identify a problem** and create a *Todo* item in the [Webshop Project Page](https://github.com/users/kayesokua/projects/3) with the problem's title, reason for the changes, affected file paths, and proposed treatment. Here's an example:
 ```
-Organization 📄: Title
-Reason ☘: A short rationale for the changes
-Scope 🔁: Provide affected files (file paths) for the changes
-To-dos 📔: Create your proposed treatment to the problem (ex. restructuring folders, decomposing methods, etc.)
+Organization 📄: Create a Refactoring Workflow
+Reason ☘: So as not to aimlessly rewrite code, we will create this workflow which will be a guide to help make improvements in small amounts and reduce the risk of introducing errors
+Scope 🔁: This mainly will affect our process of developing the application.
+To-dos 📔: Using this resource as a reference https://martinfowler.com/articles/workflowsOfRefactoring/ to make a decision.
 ```
 2. **Discuss Plan**:  Consult with a collaborator to review and finalize the plan, converting the to-do item into an issue to make it official.
-3. **Write tests** (if possible): Create tests to ensure the code still works as expected before making changes.
+3. **Write tests**: Create tests to ensure the code still works as expected before making changes.
 4. **Refactor**: Create a feature branch and start refactoring changes. Write meaningful commit messages per file/group of files or elaborate changes with a separate comment. See examples:
 ```
 git commit -m "Defined a config class for setup"

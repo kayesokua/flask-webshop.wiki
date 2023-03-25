@@ -2,7 +2,7 @@ Welcome to the Webshop Wiki! This is your go-to place for all the documentation 
 
 ## Getting Started
 
-* Our code management strategy is Feature Branching using Git Flow, so please install git-flow by running `brew install git-flow`.
+1. Our code management strategy is Feature Branching using Git Flow, so please install git-flow by running `brew install git-flow`.
 
 ## Git Workflow Guidelines
 

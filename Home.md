@@ -4,7 +4,9 @@ Welcome to the Webshop Wiki! This is your go-to place for all the documentation 
 
 * Our code management strategy is Feature Branching using Git Flow, so please install git-flow by running `brew install git-flow`.
 
-## Collaboration Guidelines
+## Git Workflow Guidelines
+
+Here's a summary of how we would use git version control in our project.
 
 ### Creating and Publishing a Feature
 Here's a quick guide on starting and publishing your feature branch:

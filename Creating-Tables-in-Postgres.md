@@ -1,0 +1,6 @@
+```
+CREATE USER webshopadmin WITH PASSWORD 'PazZw0Rd!';
+ALTER USER webshopadmin WITH SUPERUSER;
+GRANT USAGE, CREATE ON SCHEMA public TO webshopadmin;
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO webshopadmin;
+```
